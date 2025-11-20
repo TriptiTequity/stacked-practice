@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+      .marquee-animate {
+        animation: marquee 12s linear infinite;
+      }
+    </style>
+  </head>
+
+  <body >
+    <div class="flex flex-col items-center justify-center  bg-[#f8f1e6]">
+
+        <div class="pt-[6.25rem] pb-[3.75rem]">
+            <h1 class="text-[3.25rem] text-[#3e4044] font-medium">Your body tells a bigger story</h1>
+        </div>
+        <div class="pb-[3.75rem] relative flex overflow-hidden ">
+      <div class="flex  marquee-animate">
+    
+        <!-- COPY 1 -->
+        <span class="flex shrink-0 whitespace-nowrap">
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque1.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque2.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque3.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque4.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque6.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+        </span>
+    
+        <!-- COPY 2 -->
+        <span class="flex shrink-0 whitespace-nowrap">
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque1.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque2.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque3.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque4.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+          <div class="group overflow-hidden mx-4 rounded-xl">
+            <img src="/marque6.png" class="w-[18.75rem] h-[18.75rem] object-cover rounded-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer" />
+          </div>
+        </span>
+    
+      </div>
+    </div>
+     <div class="w-[58%] mx-auto text-center pb-[6.25rem] ">
+            <h1 class="text-[2.5rem] text-[#3e4044] font-medium italic leading-[4rem]">Most checkups stop at 20 biomarkers.<br/>We go over 50.</h1>
+        </div>
+    </div>
+
+
+  </body>
+</html>

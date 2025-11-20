@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero Section</title>
+</head>
+
+<body>
+    <!-- Initial full-screen container - will be removed after scroll animation -->
+    <div id="hero-fullscreen" class="fixed inset-0 w-screen h-screen max-w-8xl mx-auto z-40 overflow-hidden" style="pointer-events: auto;">
+        <img
+          id="header-front"
+          src="/stackHero.png"
+          class="absolute inset-0 w-full h-full object-cover"
+          style="width: 100vw; height: 100vh;"
+        />
+        <div id="hero-heading" class="absolute inset-0 z-50 w-full h-full flex flex-col items-center justify-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-center text-[#3e4044] ">
+                Your health data, made actionable.
+            </h1>
+            <p class="mt-6 text-lg  text-center text-gray-600 max-w-3xl">
+                Comprehensive lab testing and wearable data transformed into your personal wellness plan.
+            </p>
+            <button class="py-5 bg-[#6B2D1F] my-4 text-white font-semibold px-5  rounded-full hover:bg-[#532217] transition">
+          Join Dubai Launch
+        </button>
+        </div>
+    </div>
+
+    <div id="bento-container" class="relative pt-[100vh] flex flex-col gap-6 overflow-hidden">
+      <section class=" w-full flex justify-center items-start gap-6 relative">
+      <div id="bento-left-top" class="w-[18.75rem] h-[18.75rem] mt-[3.125rem] relative z-10" style="will-change: transform, opacity; backface-visibility: hidden;">
+        <img src="/stackheroUpMobile.png" alt="bento-left" class="w-full h-full rounded-2xl object-cover relative" style="backface-visibility: hidden; transform: translateZ(0);"/>
+      </div>
+      <div id="header-front-container" class="w-[21.875rem] h-[21.875rem] relative z-20" style="backface-visibility: hidden;">
+          <!-- Image will be moved here via JS -->
+      </div>
+      <div id="bento-right-top" class="w-[18.75rem] h-[18.75rem] mt-[3.125rem] relative z-10" style="will-change: transform, opacity; backface-visibility: hidden;">
+          <img src="/bentorightup.png" alt="bento-right" class="w-full h-full rounded-2xl object-cover relative" style="backface-visibility: hidden; transform: translateZ(0);"/>
+      </div>
+      </section>
+      
+      <section class=" w-full flex justify-center items-end gap-6 relative">
+      <div class="w-[18.75rem] h-[18.75rem] mb-[3.125rem] relative">
+        <img src="/stackheroDownMobile.png" alt="bento-right" class="w-full h-full rounded-2xl object-cover relative"/>
+      </div>
+      <div id="bg-expand-div" class="w-[21.875rem] h-[21.875rem] bg-[#6B2D1F] rounded-2xl relative z-30" style="backface-visibility: hidden; transform: translateZ(0);">
+      </div>
+      <div class="w-[18.75rem] h-[18.75rem] mb-[3.125rem] relative">
+          <img src="/sbentoDownMobile.png" alt="bento-right" class="w-full h-full rounded-2xl object-cover relative"/>
+      </div>
+      </section>
+
+      <section id="bg-card" class="opacity-0 w-full flex justify-center items-end bg-[#6B2D1F]  h-[200vh]">
+        <div class="w-[60%] text-center mx-auto text-white pb-[4rem] italic text-[3.8rem] font-semibold">
+            <h2>Stacked brings your health data to life through advanced diagnostics and personalized medical intelligence.</h2>
+        </div>
+        </section>
+
+    </div>
+</body>
+</html>
+

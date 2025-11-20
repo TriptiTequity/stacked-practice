@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vertical Marquee</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      @keyframes scrollUp {
+        0% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(-50%);
+        }
+      }
+
+      @keyframes scrollDown {
+        0% {
+          transform: translateY(-50%);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      .marquee-container {
+        overflow: hidden;
+        height: 150vh;
+        position: relative;
+        transition: transform 0.1s ease-out;
+        mask-image: linear-gradient(
+          to bottom,
+          transparent 0%,
+          rgba(0, 0, 0, 1) 10%,
+          rgba(0, 0, 0, 1) 90%,
+          transparent 100%
+        );
+      }
+
+      .marquee-content {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem; 
+        animation: scrollUp 25s linear infinite;
+      }
+
+      .marquee-content-reverse {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem; 
+        animation: scrollDown 25s linear infinite;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="h-[200vh] w-full bg-[#faf7f1]">
+      <h1
+        class="text-[2.5rem] font-medium text-[#3e4044] text-center italic pt-[3.75rem] px-[1.875rem]"
+      >
+        Join the new wellness movement
+      </h1>
+      <div id="wellness-component" class="relative w-full" style="height: 150vh;">
+
+          <div id="cards-container" class="absolute w-full flex px-[1.875rem] gap-6">
+            <div class="marquee-container w-full">
+              <div class="marquee-content">
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg "
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+              </div>
+            </div>
+            <div class="marquee-container w-full">
+              <div class="marquee-content-reverse gap-4">
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+              </div>
+            </div>
+            <div class="marquee-container w-full">
+              <div class="marquee-content">
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+              </div>
+            </div>
+            <div class="marquee-container w-full">
+              <div class="marquee-content-reverse">
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+              </div>
+            </div>
+            <div class="marquee-container w-full">
+              <div class="marquee-content">
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+              </div>
+            </div>
+            <div class="marquee-container w-full">
+              <div class="marquee-content-reverse">
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+                <img
+                  src="/wellness1.jpg"
+                  class="w-[10rem] h-[12.5rem] object-cover rounded-lg"
+                />
+              </div>
+            </div>
+          </div>
+          <div id="hide-card" class="absolute opacity-0 flex flex-col gap-[2rem] bg-[#4e2618] inset-0 items-center justify-center transition-opacity duration-500 z-10 pointer-events-none">
+            <div class="text-[#3e4044]">
+                <h1 class="text-white w-[65%] mx-auto text-center font-semibold text-[2.5rem]">We give people a place to connect, belong, and be proud to lead a new era of health and wellness.</h1>
+            </div>
+            <div class="pt-[2.625rem] w-[30%] mx-auto">
+                <img src="/people.png" class="w-full h-auto object-cover"/>
+            </div>
+          </div>
+      </div>
+
+    </div>
+  </body>
+</html>

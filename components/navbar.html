@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stacked Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <nav class="flex items-center justify-between bg-[#FAFAFA] rounded-full shadow-md  w-[90%] md:w-[53%] mx-auto mt-4 px-4 py-2">
+    <div class="hidden md:flex items-center space-x-2">
+      <img src="../68e8dffe54e6002385a4a7d4_Stacked-cinnamon.png" alt="Logo" class="h-8">
+    </div>
+    <ul class="hidden md:flex text-[#3e4044] font-medium text-[1rem] ">
+      <li><a href="#" class="hover:bg-gray-300 px-2 py-2 my-4 rounded-md">Home</a></li>
+      <li><a href="#" class="hover:bg-gray-300 px-2 py-2 my-4 rounded-md">How it works</a></li>
+      <li><a href="#" class="hover:bg-gray-300 px-2 py-2 my-4 rounded-md">Our why</a></li>
+    </ul>
+    <button class="hidden md:block bg-[#6B2D1F] text-white font-semibold px-5 py-[0.75rem] rounded-full hover:bg-[#532217] transition">
+      Join Waitlist
+    </button>
+    <button id="hamburger" class="md:hidden text-white font-semibold px-5 py-[0.75rem] rounded-full ">
+      <svg class="w-6 h-6 text-[#3e4044]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+      </button> 
+      <div class="md:hidden flex">
+        <img src="../favicon.png" alt="Logo" class="h-8">
+      </div>
+  </nav>
+</body>
+</html>
